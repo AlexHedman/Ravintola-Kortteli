@@ -243,3 +243,75 @@ header {
 .contact-form button:hover {
   background-color: #3f2e22;
 }
+
+/* Vaihe 6: Responsiivisuus */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .hero-img {
+    height: 300px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .card {
+    flex: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  header {
+    padding: 1rem;
+  }
+
+  nav ul {
+    gap: 0.75rem;
+  }
+
+  section,
+  .card {
+    padding: 1rem;
+  }
+
+  .hero-img {
+    height: 200px;
+  }
+
+  .menu-prices th,
+  .menu-prices td {
+    padding: 8px;
+  }
+
+  footer {
+    padding: 1rem;
+  }
+}
+
+/* Vaihe 6: Saavutettavuus */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #b07840;
+  outline-offset: 3px;
+}
